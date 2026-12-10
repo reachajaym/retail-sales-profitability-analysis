@@ -1,0 +1,9 @@
+Regional Performance – Business Insights
+
+Regional performance varied significantly across the four regions.
+
+The West region was the strongest performer, generating 713,471.35 in sales and 106,021.22 in profit, with a profit margin of 14.86%. The East region ranked second in both sales and profit.
+
+The Central region generated 497,800.87 in sales but achieved a relatively low profit margin of 8.06%, indicating a potential profitability concern. Although the South region recorded the lowest sales, its profit margin of 11.83% was higher than Central's.
+
+The business should investigate the factors affecting Central's profitability and examine the practices contributing to stronger margins in the West and East regions.

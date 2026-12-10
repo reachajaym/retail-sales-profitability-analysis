@@ -1,0 +1,9 @@
+Executive Overview – Business Insights
+
+The Sample Superstore dataset generated total sales of 2.27 million and total profit of 282,857.89, with an overall profit margin of 12.45%.
+
+Technology was the strongest product category in terms of both sales and profit. The West region was the leading geographical market, contributing the highest sales and profit.
+
+Furniture requires further attention because it generated substantial sales but achieved a relatively low profit margin of 2.32%. This suggests an opportunity to investigate product-level profitability, pricing and discounting within the category.
+
+Overall, the business generated positive profits, but profitability varied considerably across product categories and regions.

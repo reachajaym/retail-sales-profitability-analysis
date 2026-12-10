@@ -1,0 +1,9 @@
+Customer and Discount Analysis – Business Insights
+
+The Consumer segment generated the highest sales of 1,150,166.19 and the highest total profit of 132,669.86. However, Home Office achieved the highest profit margin at 14.05%, followed by Corporate at 12.97% and Consumer at 11.53%.
+
+The customer analysis identifies the top 10 customers by sales, helping the business understand its major revenue contributors.
+
+The relationship between discount and profit showed a weak negative correlation of approximately -0.222. This suggests that higher discounts tend to be associated with lower profits, although correlation does not establish causation.
+
+The business should evaluate discounting practices while continuing to understand the different profitability characteristics of each customer segment.
